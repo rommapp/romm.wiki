@@ -10,43 +10,8 @@ We’ve put together some guidelines for those anyone who wants to use our name 
   <br />
 </div>
 
-The logo should always be used in its standard colors:
+The logo should always be used in its standard colors: <img src="resources/romm/ede5f8.png" height="16px" width="16px"> #ede5f8, <img src="resources/romm/bea4e1.png" height="16px" width="16px"> #bea4e1, <img src="resources/romm/371f69.png" height="16px" width="16px"> #371f69, <img src="resources/romm/553e98.png" height="16px" width="16px"> #553e98, <img src="resources/romm/e6c7a7.png" height="16px" width="16px"> #e6c7a7, and <img src="resources/romm/e1a38d.png" height="16px" width="16px"> #e1a38d.
 
-<span style="display: flex; align-items: center;">
-  <img src="resources/romm/ede5f8.png" height="24px" width="24px">
-  &nbsp;
-  #ede5f8
-</span>
-<br />
-<span style="display: flex; align-items: center;">
-  <img src="resources/romm/bea4e1.png" height="24px" width="24px">
-  &nbsp;
-  #bea4e1
-</span>
-<br />
-<span style="display: flex; align-items: center;">
-  <img src="resources/romm/371f69.png" height="24px" width="24px">
-  &nbsp;
-  #371f69
-</span>
-<br />
-<span style="display: flex; align-items: center;">
-  <img src="resources/romm/553e98.png" height="24px" width="24px">
-  &nbsp;
-  #553e98
-</span>
-<br />
-<span style="display: flex; align-items: center;">
-  <img src="resources/romm/e6c7a7.png" height="24px" width="24px">
-  &nbsp;
-  #e6c7a7
-</span>
-<br />
-<span style="display: flex; align-items: center;">
-  <img src="resources/romm/e1a38d.png" height="24px" width="24px">
-  &nbsp;
-  #e1a38d
-</span>
 
 ## Do these things
 
