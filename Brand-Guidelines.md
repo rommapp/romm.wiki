@@ -6,6 +6,8 @@ We’ve put together some guidelines for those anyone who wants to use our name 
 
 <div align="center">
   <img src="resources/romm/logo.svg" height="180px" width="180px" alt="romm logo">
+  <br />
+  <br />
 </div>
 
 The logo should always be used in its standard colors: `#ede5f8`, `#bea4e1`, `#371f69`, `#553e98`, `#e6c7a7`, and `#e1a38d`.
