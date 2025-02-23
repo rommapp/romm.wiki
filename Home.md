@@ -1,5 +1,8 @@
-<div align="center">
-Official Website: <a href="https://romm.app" >https://romm.app</a> | Demo Website: <a href="https://romm.app" >https://demo.romm.app</a>
-<div>
-<br />
-<img style="width: 800px;" src="./resources/social_preview.svg" />
+<h1 style="text-align: center;">
+  Documentation has been moved to <a href="https://docs.romm.app">docs.romm.app</a>
+  <br />
+  <br />
+  <a href="https://docs.romm.app">
+    <img style="width: 800px;" src="./resources/romm/docs-preview.png" />
+  </a>
+</h1>
